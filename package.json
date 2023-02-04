@@ -2,9 +2,9 @@
   "version": "0.2.1",
   "name": "root",
   "scripts": {
-    "build": "cd packages/generator; yarn generate",
-    "build-packages": "cd packages/generator; yarn generate-packages;",
-    "build-images": "cd packages/generator; yarn generate-images",
+    "build": "node init && cd packages/generator; yarn generate",
+    "build-packages": "node init && cd packages/generator; yarn generate-packages;",
+    "build-images": "node init && cd packages/generator; yarn generate-images",
     "publish-font-packages": "cd packages/generator; yarn publish-font-packages"
   },
   "private": true
